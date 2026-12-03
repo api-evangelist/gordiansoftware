@@ -64,5 +64,119 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Gordiansoftware is a company surfaced via the API Evangelist harvest backlog (source: secondary-market) and added to the network as a stub for full-pipeline profiling.
-- https://equityzen.com/company/gordiansoftware
+Gordian Software provides a unified API platform for airline ancillary services, enabling travel platforms and airlines to integrate and sell ancillary products such as baggage, seat selection, and lounge access. The company aims to simplify complex airline data and streamline revenue generation through a single, customizable API and widget solutions. Founded in 2017, Gordian serves global travel platforms, offering extensive documentation, SDKs, and support to accelerate integration and improve traveler experiences.
+
+**Areas:** Company · TravelTech · AirlineAncillaries · APIPlatform · SaaS
+
+## Gordiansoftware on APIs.io
+
+Everything profiled for Gordiansoftware is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/gordiansoftware/](https://apis.io/providers/gordiansoftware/)** — or go straight to one of the APIs or properties below.
+
+### APIs (7)
+
+- [Gordiansoftware Authorization API](https://apis.io/apis/gordiansoftware/gordiansoftware-authorization-api/) — Our API is designed for both server and client calls. Use the API key for server-to-server calls and the JWT trip tokens for client-to-server calls.
+- [Gordiansoftware Basket API](https://apis.io/apis/gordiansoftware/gordiansoftware-basket-api/) — Manage the basket items of a trip.
+- [Gordiansoftware Callbacks API](https://apis.io/apis/gordiansoftware/gordiansoftware-callbacks-api/) — Receive notifications for trip events.
+- [Gordiansoftware Cancel API](https://apis.io/apis/gordiansoftware/gordiansoftware-cancel-api/) — Cancel flights and some ancillaries.
+- [Gordiansoftware Refunds API](https://apis.io/apis/gordiansoftware/gordiansoftware-refunds-api/) — Endpoints related to refunds.
+- [Gordiansoftware Search API](https://apis.io/apis/gordiansoftware/gordiansoftware-search-api/) — Search for tickets and ancillaries. You can start a search for one or multiple kinds of product at once.
+- [Gordiansoftware Trip API](https://apis.io/apis/gordiansoftware/gordiansoftware-trip-api/) — Trips are the start of all the interactions with the Gordian API. For each user of your site planning or managing a trip, create a `trip` in the Gordian…
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Gordiansoftware Webhooks](https://apis.io/asyncapis/gordiansoftware/gordiansoftware-webhooks/)
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Gordiansoftware Agentic Access](https://apis.io/agentic-access/gordiansoftware/gordiansoftware-agentic-access/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Gordiansoftware API Rules](https://apis.io/rules/gordiansoftware/gordiansoftware-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Gordiansoftware Authentication](https://apis.io/security/gordiansoftware/gordiansoftware-authentication/)
+- [Gordiansoftware Domain Security](https://apis.io/security/gordiansoftware/gordiansoftware-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://www.gordiansoftware.com)
+- [Documentation](https://docs.gordiansoftware.com)
+- [Getting started](https://docs.gordiansoftware.com/#get-started-with-gordian-api)
+- [API reference](https://docs.gordiansoftware.com/reference)
+- [Changelog](https://docs.gordiansoftware.com/changelog)
+- [Terms of service](https://www.gordiansoftware.com/terms-of-use)
+- [Privacy policy](https://www.gordiansoftware.com/privacy-policy)
+- [GitHub](https://github.com/gordiansoftware)
+- [Status](https://status.gordiansoftware.com/)
+
+## API Evangelist rating
+
+**Kin Score 51.5** — developing · rubric 0.27.0 · scored 2026-12-03
+
+| Facet | Score |
+|---|---|
+| Discoverability | 67.9 |
+| Contract quality | 51.9 |
+| Contract governance | 79.1 |
+| Operational transparency | 44.7 |
+| Developer ergonomics | 54.0 |
+| Access clarity | 21.1 |
+
+**Agent readiness 39.2** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | — |
+| Event Surface Described | unknown |
+| Agent Skills | unknown |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+
+**Regulatory alignment 24.5** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/gordiansoftware/](https://apis.io/providers/gordiansoftware/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Gordiansoftware: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/gordiansoftware/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
